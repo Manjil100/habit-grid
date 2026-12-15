@@ -1,0 +1,11 @@
+{
+  "name": "habit-grid",
+  "version": "0.1.0",
+  "description": "Track daily habits in the terminal and see them as a contribution-style grid.",
+  "type": "module",
+  "bin": { "habit": "bin/habit.js" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=20" },
+  "author": "Manjil",
+  "license": "MIT"
+}
